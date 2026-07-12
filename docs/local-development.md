@@ -2,6 +2,22 @@
 
 Esta guía documenta comandos operativos mínimos para levantar dependencias locales durante la foundation del repositorio.
 
+## Variables de entorno de la API
+
+La API carga `apps/api/.env` sólo durante su inicio local. Crealo a partir del ejemplo:
+
+```bash
+cp apps/api/.env.example apps/api/.env
+```
+
+`apps/api/.env.example` documenta las variables propias de la API:
+
+- `NODE_ENV`: entorno de ejecución. Puede ser `development`, `test` o `production`; el valor default es `development`.
+- `PORT`: puerto HTTP de la API; el valor default es `3001`.
+- `DATABASE_URL`: URL de conexión PostgreSQL. Debe usar una URL válida de PostgreSQL.
+
+El `.env.example` de la raíz corresponde exclusivamente a Docker Compose; no configura el runtime de la API. Ambos archivos `.env` locales están excluidos de Git.
+
 ## PostgreSQL local
 
 PostgreSQL se ejecuta mediante Docker Compose usando valores locales no sensibles definidos en `.env.example`.

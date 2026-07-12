@@ -75,14 +75,14 @@
 
 ## 7. Variables de entorno
 
-- [ ] Crear `apps/api/.env.example`.
-- [ ] Documentar `NODE_ENV`, `PORT` y `DATABASE_URL`.
-- [ ] Configurar validación de variables de entorno mediante Zod.
-- [ ] Ejecutar la validación durante el runtime de la API.
-- [ ] Mostrar errores claros cuando una variable requerida sea inválida o inexistente.
-- [ ] Evitar que la validación de runtime bloquee lint, typecheck o tareas que no inicien la aplicación.
-- [ ] No crear `apps/web/.env.example` mientras el frontend no consuma variables públicas.
-- [ ] No agregar `NEXT_PUBLIC_API_URL` en este milestone.
+- [x] Crear `apps/api/.env.example`.
+- [x] Documentar `NODE_ENV`, `PORT` y `DATABASE_URL`.
+- [x] Configurar validación de variables de entorno mediante Zod.
+- [x] Ejecutar la validación durante el runtime de la API.
+- [x] Mostrar errores claros cuando una variable requerida sea inválida o inexistente.
+- [x] Evitar que la validación de runtime bloquee lint, typecheck o tareas que no inicien la aplicación.
+- [x] No crear `apps/web/.env.example` mientras el frontend no consuma variables públicas.
+- [x] No agregar `NEXT_PUBLIC_API_URL` en este milestone.
 
 ## 8. Tests del backend
 
