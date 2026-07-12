@@ -18,20 +18,20 @@ Preparar la estructura técnica mínima para comenzar a desarrollar features de 
 
 ### Incluye
 
-* Configurar el monorepo con pnpm workspaces.
-* Crear `apps/api`.
-* Crear `apps/web`.
-* Configurar TypeScript strict mode.
-* Configurar lint y formatting.
-* Configurar scripts globales.
-* Configurar PostgreSQL con Docker Compose.
-* Configurar Prisma.
-* Configurar variables de entorno.
-* Configurar testing inicial.
-* Configurar GitHub Actions.
-* Crear un endpoint de health check.
-* Crear una pantalla inicial del frontend.
-* Documentar cómo ejecutar el proyecto localmente.
+- Configurar el monorepo con pnpm workspaces.
+- Crear `apps/api`.
+- Crear `apps/web`.
+- Configurar TypeScript strict mode.
+- Configurar lint y formatting.
+- Configurar scripts globales.
+- Configurar PostgreSQL con Docker Compose.
+- Configurar Prisma.
+- Configurar variables de entorno.
+- Configurar testing inicial.
+- Configurar GitHub Actions.
+- Crear un endpoint de health check.
+- Crear una pantalla inicial del frontend.
+- Documentar cómo ejecutar el proyecto localmente.
 
 ### Resultado esperado
 
@@ -62,17 +62,17 @@ Permitir que un usuario pueda registrarse, iniciar sesión y acceder a rutas pro
 
 ### Incluye
 
-* Modelo `User`.
-* Registro mediante email y contraseña.
-* Hashing seguro de contraseña.
-* Inicio de sesión.
-* Cierre de sesión.
-* Persistencia de sesión.
-* Endpoint para obtener el usuario autenticado.
-* Protección de endpoints privados.
-* Protección de rutas privadas en el frontend.
-* Pantallas de registro e inicio de sesión.
-* Tests de autenticación.
+- Modelo `User`.
+- Registro mediante email y contraseña.
+- Hashing seguro de contraseña.
+- Inicio de sesión.
+- Cierre de sesión.
+- Persistencia de sesión.
+- Endpoint para obtener el usuario autenticado.
+- Protección de endpoints privados.
+- Protección de rutas privadas en el frontend.
+- Pantallas de registro e inicio de sesión.
+- Tests de autenticación.
 
 ### Resultado esperado
 
@@ -95,17 +95,17 @@ Permitir que los usuarios organicen su trabajo dentro de workspaces.
 
 ### Incluye
 
-* Modelo `Workspace`.
-* Modelo `WorkspaceMember`.
-* Roles `OWNER` y `MEMBER`.
-* Creación de workspaces.
-* Listado de workspaces del usuario.
-* Selección de workspace activo.
-* Visualización de miembros.
-* Incorporación de usuarios existentes mediante email.
-* Validación de pertenencia al workspace.
-* Validación de roles.
-* Tests de aislamiento entre workspaces.
+- Modelo `Workspace`.
+- Modelo `WorkspaceMember`.
+- Roles `OWNER` y `MEMBER`.
+- Creación de workspaces.
+- Listado de workspaces del usuario.
+- Selección de workspace activo.
+- Visualización de miembros.
+- Incorporación de usuarios existentes mediante email.
+- Validación de pertenencia al workspace.
+- Validación de roles.
+- Tests de aislamiento entre workspaces.
 
 ### Resultado esperado
 
@@ -128,22 +128,23 @@ Permitir la creación y administración básica de projects dentro de un workspa
 
 ### Incluye
 
-* Modelo `Project`.
-* Modelo `Status`.
-* Creación de projects.
-* Listado de projects por workspace.
-* Visualización de un project.
-* Edición de nombre y descripción.
-* Archivado de projects.
-* Creación automática de los status iniciales:
+- Modelo `Project`.
+- Modelo `Status`.
+- Creación de projects.
+- Listado de projects por workspace.
+- Visualización de un project.
+- Edición de nombre y descripción.
+- Archivado de projects.
+- Creación automática de los status iniciales:
 
-  * Backlog
-  * Todo
-  * In Progress
-  * In Review
-  * Done
-* Validación de autorización.
-* Tests principales.
+  - Backlog
+  - Todo
+  - In Progress
+  - In Review
+  - Done
+
+- Validación de autorización.
+- Tests principales.
 
 ### Resultado esperado
 
@@ -166,17 +167,17 @@ Implementar la gestión principal de issues.
 
 ### Incluye
 
-* Modelo `Issue`.
-* Creación de issues.
-* Visualización de una issue.
-* Edición de título y descripción.
-* Cambio de prioridad.
-* Asignación y remoción de responsable.
-* Validación de que el responsable pertenezca al workspace.
-* Archivado de issues.
-* Listado paginado de issues.
-* Errores consistentes.
-* Tests de reglas de negocio y autorización.
+- Modelo `Issue`.
+- Creación de issues.
+- Visualización de una issue.
+- Edición de título y descripción.
+- Cambio de prioridad.
+- Asignación y remoción de responsable.
+- Validación de que el responsable pertenezca al workspace.
+- Archivado de issues.
+- Listado paginado de issues.
+- Errores consistentes.
+- Tests de reglas de negocio y autorización.
 
 ### Resultado esperado
 
@@ -199,18 +200,18 @@ Implementar el flujo central de FlowBoard mediante un board Kanban persistente.
 
 ### Incluye
 
-* Visualización de columnas según los status del project.
-* Visualización de issues dentro de cada columna.
-* Drag and drop.
-* Movimiento de issues entre columnas.
-* Reordenamiento dentro de una columna.
-* Persistencia de `statusId` y `position`.
-* Optimistic updates.
-* Rollback ante errores.
-* Validación de autorización.
-* Manejo de concurrencia básica.
-* Tests de movimiento y reordenamiento.
-* Test end-to-end del flujo principal del board.
+- Visualización de columnas según los status del project.
+- Visualización de issues dentro de cada columna.
+- Drag and drop.
+- Movimiento de issues entre columnas.
+- Reordenamiento dentro de una columna.
+- Persistencia de `statusId` y `position`.
+- Optimistic updates.
+- Rollback ante errores.
+- Validación de autorización.
+- Manejo de concurrencia básica.
+- Tests de movimiento y reordenamiento.
+- Test end-to-end del flujo principal del board.
 
 ### Resultado esperado
 
@@ -232,14 +233,14 @@ Permitir que los usuarios encuentren y segmenten issues.
 
 ### Incluye
 
-* Búsqueda por texto.
-* Filtro por status.
-* Filtro por prioridad.
-* Filtro por responsable.
-* Combinación de filtros.
-* Sincronización de filtros con la URL cuando resulte práctico.
-* Estados vacíos.
-* Tests de filtros principales.
+- Búsqueda por texto.
+- Filtro por status.
+- Filtro por prioridad.
+- Filtro por responsable.
+- Combinación de filtros.
+- Sincronización de filtros con la URL cuando resulte práctico.
+- Estados vacíos.
+- Tests de filtros principales.
 
 ### Resultado esperado
 
@@ -255,20 +256,21 @@ Incorporar colaboración y trazabilidad básica dentro de una issue.
 
 ### Incluye
 
-* Modelo `Comment`.
-* Modelo `Activity`.
-* Creación de comentarios.
-* Listado de comentarios.
-* Registro de actividades:
+- Modelo `Comment`.
+- Modelo `Activity`.
+- Creación de comentarios.
+- Listado de comentarios.
+- Registro de actividades:
 
-  * creación de issue;
-  * cambio de status;
-  * cambio de prioridad;
-  * cambio de responsable;
-  * creación de comentario;
-  * archivado de issue.
-* Visualización cronológica dentro del detalle de la issue.
-* Tests principales.
+  - creación de issue;
+  - cambio de status;
+  - cambio de prioridad;
+  - cambio de responsable;
+  - creación de comentario;
+  - archivado de issue.
+
+- Visualización cronológica dentro del detalle de la issue.
+- Tests principales.
 
 ### Resultado esperado
 
@@ -289,21 +291,21 @@ Preparar el MVP para ser presentado y utilizado fuera del entorno local.
 
 ### Incluye
 
-* Revisión de autorización.
-* Revisión de aislamiento entre workspaces.
-* Revisión de errores de API.
-* Revisión de accesibilidad básica.
-* Tests end-to-end del flujo completo.
-* Seed de datos de demostración.
-* CI completo.
-* Deploy del frontend.
-* Deploy del backend.
-* Deploy de PostgreSQL.
-* Variables de entorno de producción.
-* README final.
-* Capturas o demo.
-* Diagrama de arquitectura.
-* Registro del benchmark de desarrollo asistido por IA.
+- Revisión de autorización.
+- Revisión de aislamiento entre workspaces.
+- Revisión de errores de API.
+- Revisión de accesibilidad básica.
+- Tests end-to-end del flujo completo.
+- Seed de datos de demostración.
+- CI completo.
+- Deploy del frontend.
+- Deploy del backend.
+- Deploy de PostgreSQL.
+- Variables de entorno de producción.
+- README final.
+- Capturas o demo.
+- Diagrama de arquitectura.
+- Registro del benchmark de desarrollo asistido por IA.
 
 ### Resultado esperado
 

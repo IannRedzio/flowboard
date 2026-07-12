@@ -10,7 +10,8 @@ export default function HomePage() {
             La web está operativa.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-8 text-zinc-300">
-            Foundation inicial de Next.js, App Router, TypeScript y Tailwind CSS lista para evolucionar.
+            Foundation inicial de Next.js, App Router, TypeScript y Tailwind CSS
+            lista para evolucionar.
           </p>
         </div>
       </section>
