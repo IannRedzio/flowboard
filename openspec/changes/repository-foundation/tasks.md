@@ -53,14 +53,14 @@
 
 ## 5. PostgreSQL local y Docker Compose
 
-- [ ] Crear `.env.example` en la raíz para las variables utilizadas por Docker Compose.
-- [ ] Agregar `docker-compose.yml` con PostgreSQL para desarrollo local.
-- [ ] Exponer PostgreSQL en el puerto `5432`.
-- [ ] Configurar un volumen persistente para los datos locales.
-- [ ] Configurar un health check para PostgreSQL.
-- [ ] Utilizar únicamente valores locales y no sensibles en los ejemplos.
-- [ ] Verificar la configuración mediante `docker compose config`.
-- [ ] Documentar cómo iniciar, comprobar y detener PostgreSQL.
+- [x] Crear `.env.example` en la raíz para las variables utilizadas por Docker Compose.
+- [x] Agregar `docker-compose.yml` con PostgreSQL para desarrollo local.
+- [x] Exponer PostgreSQL en el puerto `5432`.
+- [x] Configurar un volumen persistente para los datos locales.
+- [x] Configurar un health check para PostgreSQL.
+- [x] Utilizar únicamente valores locales y no sensibles en los ejemplos.
+- [x] Verificar la configuración mediante `docker compose config`.
+- [x] Documentar cómo iniciar, comprobar y detener PostgreSQL.
 
 ## 6. Prisma
 
