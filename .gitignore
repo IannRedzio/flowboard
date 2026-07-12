@@ -1,0 +1,32 @@
+# Dependencias
+node_modules/
+.pnpm-store/
+
+# Builds y artefactos generados
+dist/
+build/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+
+# Archivos de entorno locales
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema y editores
+.DS_Store
+.idea/
+.vscode/
+
+# Artefactos locales de agentes
+.atl/

@@ -2,15 +2,15 @@
 
 ## 1. Reproducibilidad y configuración del monorepo
 
-- [ ] Crear `.nvmrc` declarando Node.js 22.
-- [ ] Crear el `package.json` raíz con `private: true`.
-- [ ] Declarar Node.js 22 mediante `engines.node`.
-- [ ] Declarar la versión exacta de pnpm mediante `packageManager`.
-- [ ] Crear `pnpm-workspace.yaml` incluyendo `apps/*`.
-- [ ] Generar e incluir `pnpm-lock.yaml` en Git.
-- [ ] Crear `tsconfig.base.json` con TypeScript strict mode.
-- [ ] Configurar `.gitignore` para dependencias, builds, cobertura, archivos de entorno locales y artefactos generados.
-- [ ] Crear los scripts globales `dev`, `lint`, `typecheck`, `test`, `test:integration`, `test:e2e`, `build`, `format` y `format:check`.
+- [x] Crear `.nvmrc` declarando Node.js 22.
+- [x] Crear el `package.json` raíz con `private: true`.
+- [x] Declarar Node.js 22 mediante `engines.node`.
+- [x] Declarar la versión exacta de pnpm mediante `packageManager`.
+- [x] Crear `pnpm-workspace.yaml` incluyendo `apps/*`.
+- [x] Generar e incluir `pnpm-lock.yaml` en Git.
+- [x] Crear `tsconfig.base.json` con TypeScript strict mode.
+- [x] Configurar `.gitignore` para dependencias, builds, cobertura, archivos de entorno locales y artefactos generados.
+- [x] Crear los scripts globales `dev`, `lint`, `typecheck`, `test`, `test:integration`, `test:e2e`, `build`, `format` y `format:check`.
 
 ## 2. Backend base en `apps/api`
 
