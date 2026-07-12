@@ -1,0 +1,71 @@
+schema: spec-driven
+
+context: |
+  Proyecto: FlowBoard.
+
+  FlowBoard es una aplicación web de gestión de proyectos inspirada en
+  Linear, Jira y Trello, orientada a equipos pequeños y desarrolladores
+  independientes.
+
+  Fuentes de contexto obligatorias:
+  - AGENTS.md define las reglas de ingeniería y colaboración.
+  - docs/product-brief.md define la visión del producto.
+  - docs/mvp-scope.md define el alcance del MVP.
+  - docs/roadmap.md define los milestones y su orden.
+
+  Idioma:
+  - Toda specification, propuesta, diseño, tarea, documentación,
+    explicación y comentario debe escribirse en español.
+  - Los nombres de variables, funciones, clases, interfaces, tipos,
+    archivos, endpoints, tablas y convenciones técnicas deben mantenerse
+    en inglés.
+
+  Stack previsto:
+  - Monorepo con pnpm workspaces.
+  - Frontend con Next.js, React y TypeScript.
+  - Backend con NestJS y TypeScript.
+  - PostgreSQL mediante Prisma.
+  - Docker Compose para dependencias locales.
+  - Jest o Vitest, Supertest y Playwright para testing.
+  - TypeScript strict mode.
+
+  Principios:
+  - Mantener el alcance definido para cada milestone.
+  - Evitar abstracciones y dependencias innecesarias.
+  - Verificar autenticación, autorización y aislamiento por workspace.
+  - No implementar funcionalidades fuera de la specification.
+  - No afirmar que una validación pasó sin haberla ejecutado.
+
+rules:
+  proposal:
+    - Escribir todo el contenido en español.
+    - Explicar claramente el problema, el objetivo y el alcance.
+    - Indicar explícitamente qué queda fuera del cambio.
+    - Identificar dependencias con milestones anteriores o posteriores.
+    - No incluir detalles de implementación que pertenezcan al diseño.
+
+  specs:
+    - Escribir todo el contenido en español.
+    - Definir comportamiento observable y verificable.
+    - Incluir escenarios con DADO, CUANDO y ENTONCES.
+    - Incluir reglas de autorización y aislamiento por workspace cuando correspondan.
+    - Incluir validaciones, casos límite y escenarios de error.
+    - No incluir decisiones de librerías, carpetas u ORM.
+    - Cada Requirement debe contener literalmente MUST o SHALL en mayúsculas dentro de su cuerpo; no alcanza con utilizar únicamente la palabra DEBE.
+
+  design:
+    - Escribir todo el contenido en español.
+    - Explicar las decisiones técnicas y sus motivos.
+    - Identificar componentes, contratos y modelos afectados.
+    - Considerar seguridad, testing, migraciones y manejo de errores.
+    - Evitar capas, patrones o abstracciones sin una necesidad concreta.
+    - Documentar alternativas relevantes descartadas.
+
+  tasks:
+    - Escribir todo el contenido en español.
+    - Crear tareas pequeñas, ordenadas y verificables.
+    - Separar configuración, implementación, testing y documentación.
+    - Incluir lint, typecheck, tests y build como tareas de validación.
+    - No marcar una tarea como terminada antes de ejecutar sus validaciones.
+    - Si vas a ejecutar una terminal o instalar alguna librería antes usa el comando nvm use 22.
+    
