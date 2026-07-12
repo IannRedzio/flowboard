@@ -32,14 +32,14 @@
 
 ## 3. Frontend base en `apps/web`
 
-- [ ] Crear la aplicación Next.js mínima en `apps/web` usando App Router y TypeScript.
-- [ ] Configurar TypeScript estricto extendiendo `tsconfig.base.json`.
-- [ ] Configurar Tailwind CSS.
-- [ ] Configurar la aplicación para ejecutarse en el puerto `3000`.
-- [ ] Crear una página inicial mínima de FlowBoard.
-- [ ] Evitar formularios, dashboards, navegación o datos mockeados de features futuras.
-- [ ] No inicializar shadcn/ui en este milestone.
-- [ ] Configurar los scripts locales `dev`, `lint`, `typecheck`, `test:e2e` y `build`.
+- [x] Crear la aplicación Next.js mínima en `apps/web` usando App Router y TypeScript.
+- [x] Configurar TypeScript estricto extendiendo `tsconfig.base.json`.
+- [x] Configurar Tailwind CSS.
+- [x] Configurar la aplicación para ejecutarse en el puerto `3000`.
+- [x] Crear una página inicial mínima de FlowBoard.
+- [x] Evitar formularios, dashboards, navegación o datos mockeados de features futuras.
+- [x] No inicializar shadcn/ui en este milestone.
+- [x] Configurar los scripts locales `dev`, `lint`, `typecheck`, `test:e2e` y `build`.
 
 ## 4. Lint y formatting
 
