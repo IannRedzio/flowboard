@@ -64,14 +64,14 @@
 
 ## 6. Prisma
 
-- [ ] Instalar y configurar Prisma dentro de `apps/api`.
-- [ ] Crear `apps/api/prisma/schema.prisma`.
-- [ ] Configurar PostgreSQL como datasource mediante `DATABASE_URL`.
-- [ ] Configurar la generación de Prisma Client.
-- [ ] Mantener el schema inicial sin modelos de dominio.
-- [ ] Agregar scripts para generar Prisma Client.
-- [ ] Agregar scripts para ejecutar migraciones cuando existan modelos en milestones posteriores.
-- [ ] Verificar que Prisma Client pueda generarse correctamente.
+- [x] Instalar y configurar Prisma dentro de `apps/api`.
+- [x] Crear `apps/api/prisma/schema.prisma`.
+- [x] Configurar PostgreSQL como datasource mediante `DATABASE_URL`.
+- [x] Configurar la generación de Prisma Client.
+- [x] Mantener el schema inicial sin modelos de dominio.
+- [x] Agregar scripts para generar Prisma Client.
+- [x] Agregar scripts para ejecutar migraciones cuando existan modelos en milestones posteriores.
+- [x] Verificar que Prisma Client pueda generarse correctamente.
 
 ## 7. Variables de entorno
 

@@ -8,17 +8,23 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "node -e \"console.log('Unit tests pendientes para la seccion 8.')\"",
     "test:integration": "node -e \"console.log('Integration tests pendientes para la seccion 8.')\"",
-    "build": "tsc -p tsconfig.build.json"
+    "build": "tsc -p tsconfig.build.json",
+    "prisma:generate": "prisma generate",
+    "prisma:validate": "prisma validate",
+    "prisma:migrate:dev": "prisma migrate dev",
+    "prisma:migrate:deploy": "prisma migrate deploy"
   },
   "dependencies": {
     "@nestjs/common": "^11.1.9",
     "@nestjs/core": "^11.1.9",
     "@nestjs/platform-express": "^11.1.9",
+    "@prisma/client": "6.19.2",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2"
   },
   "devDependencies": {
     "@types/node": "^22.20.1",
+    "prisma": "6.19.2",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   }
