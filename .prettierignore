@@ -1,0 +1,30 @@
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Builds y artefactos
+dist/
+**/dist/
+build/
+**/build/
+.next/
+**/.next/
+out/
+**/out/
+coverage/
+**/coverage/
+playwright-report/
+**/playwright-report/
+test-results/
+**/test-results/
+
+# Archivos generados
+pnpm-lock.yaml
+package-lock.json
+**/next-env.d.ts
+**/*.tsbuildinfo
+
+# Integraciones y artefactos de agentes
+.codex/
+.opencode/
+.atl/

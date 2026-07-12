@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "scripts": {
     "dev": "next dev -p 3000",
-    "lint": "tsc --noEmit -p tsconfig.json",
+    "lint": "eslint .",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test:e2e": "node -e \"console.log('End-to-end tests pendientes para la seccion 9.')\"",
     "build": "next build"

@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "scripts": {
     "dev": "tsx watch src/main.ts",
-    "lint": "tsc --noEmit -p tsconfig.json",
+    "lint": "eslint .",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "node -e \"console.log('Unit tests pendientes para la seccion 8.')\"",
     "test:integration": "node -e \"console.log('Integration tests pendientes para la seccion 8.')\"",

@@ -43,13 +43,13 @@
 
 ## 4. Lint y formatting
 
-- [ ] Configurar ESLint para la API.
-- [ ] Configurar ESLint para la aplicación web.
-- [ ] Configurar Prettier desde la raíz del repositorio.
-- [ ] Agregar reglas para excluir builds, cobertura, dependencias y archivos generados.
-- [ ] Configurar el script global `format`.
-- [ ] Configurar el script global `format:check`.
-- [ ] Verificar que lint y formatting no dependan de PostgreSQL ni de servicios externos.
+- [x] Configurar ESLint para la API.
+- [x] Configurar ESLint para la aplicación web.
+- [x] Configurar Prettier desde la raíz del repositorio.
+- [x] Agregar reglas para excluir builds, cobertura, dependencias y archivos generados.
+- [x] Configurar el script global `format`.
+- [x] Configurar el script global `format:check`.
+- [x] Verificar que lint y formatting no dependan de PostgreSQL ni de servicios externos.
 
 ## 5. PostgreSQL local y Docker Compose
 
