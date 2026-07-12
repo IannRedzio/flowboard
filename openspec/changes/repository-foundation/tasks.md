@@ -14,13 +14,13 @@
 
 ## 2. Backend base en `apps/api`
 
-- [ ] Crear la aplicación NestJS mínima en `apps/api`.
-- [ ] Configurar TypeScript estricto extendiendo `tsconfig.base.json`.
-- [ ] Configurar la API para ejecutarse en el puerto `3001`.
-- [ ] Mantener los controllers sin lógica de negocio innecesaria.
-- [ ] Implementar `GET /health`.
-- [ ] Hacer que `GET /health` responda HTTP `200`.
-- [ ] Hacer que `GET /health` responda exactamente:
+- [x] Crear la aplicación NestJS mínima en `apps/api`.
+- [x] Configurar TypeScript estricto extendiendo `tsconfig.base.json`.
+- [x] Configurar la API para ejecutarse en el puerto `3001`.
+- [x] Mantener los controllers sin lógica de negocio innecesaria.
+- [x] Implementar `GET /health`.
+- [x] Hacer que `GET /health` responda HTTP `200`.
+- [x] Hacer que `GET /health` responda exactamente:
 
 ```json
 {
@@ -28,7 +28,7 @@
 }
 ```
 
-- [ ] Configurar los scripts locales `dev`, `lint`, `typecheck`, `test`, `test:integration` y `build`.
+- [x] Configurar los scripts locales `dev`, `lint`, `typecheck`, `test`, `test:integration` y `build`.
 
 ## 3. Frontend base en `apps/web`
 
