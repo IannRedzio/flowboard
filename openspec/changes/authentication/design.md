@@ -60,18 +60,18 @@ Alternativas descartadas:
 
 Prisma incorporará sólo estos modelos:
 
-| Modelo | Campo | Tipo y restricción |
-| --- | --- | --- |
-| `User` | `id` | `String @id @default(uuid()) @db.Uuid` |
-| `User` | `email` | `String @unique` |
-| `User` | `passwordHash` | `String` |
-| `User` | `createdAt` | `DateTime @default(now())` |
-| `User` | `updatedAt` | `DateTime @updatedAt` |
-| `Session` | `id` | `String @id @default(uuid()) @db.Uuid` |
-| `Session` | `tokenHash` | `String @unique` |
-| `Session` | `userId` | `String @db.Uuid` |
-| `Session` | `createdAt` | `DateTime @default(now())` |
-| `Session` | `expiresAt` | `DateTime` |
+| Modelo    | Campo          | Tipo y restricción                     |
+| --------- | -------------- | -------------------------------------- |
+| `User`    | `id`           | `String @id @default(uuid()) @db.Uuid` |
+| `User`    | `email`        | `String @unique`                       |
+| `User`    | `passwordHash` | `String`                               |
+| `User`    | `createdAt`    | `DateTime @default(now())`             |
+| `User`    | `updatedAt`    | `DateTime @updatedAt`                  |
+| `Session` | `id`           | `String @id @default(uuid()) @db.Uuid` |
+| `Session` | `tokenHash`    | `String @unique`                       |
+| `Session` | `userId`       | `String @db.Uuid`                      |
+| `Session` | `createdAt`    | `DateTime @default(now())`             |
+| `Session` | `expiresAt`    | `DateTime`                             |
 
 `Session.userId` tendrá una relación obligatoria con `User.id` y `onDelete: Cascade`. Se agregarán índices para `userId` y `expiresAt`; `email` y `tokenHash` ya tendrán índices únicos. No se crearán campos opcionales anticipados.
 
@@ -99,12 +99,12 @@ Alternativas descartadas:
 
 Los endpoints serán:
 
-| Método y ruta | Acceso | Respuesta exitosa |
-| --- | --- | --- |
-| `POST /auth/register` | Público, con CSRF | HTTP `201`, usuario público y cookie |
-| `POST /auth/login` | Público, con CSRF y rate limit | HTTP `200`, usuario público y cookie |
-| `POST /auth/logout` | Público, con CSRF | HTTP `204` y cookie expirada |
-| `GET /auth/me` | Privado | HTTP `200` con `id`, `email`, `createdAt` |
+| Método y ruta         | Acceso                         | Respuesta exitosa                         |
+| --------------------- | ------------------------------ | ----------------------------------------- |
+| `POST /auth/register` | Público, con CSRF              | HTTP `201`, usuario público y cookie      |
+| `POST /auth/login`    | Público, con CSRF y rate limit | HTTP `200`, usuario público y cookie      |
+| `POST /auth/logout`   | Público, con CSRF              | HTTP `204` y cookie expirada              |
+| `GET /auth/me`        | Privado                        | HTTP `200` con `id`, `email`, `createdAt` |
 
 `register` calculará el password hash y el token antes de abrir una transacción Prisma. Dentro de la transacción creará `User` y `Session`; si cualquiera falla, ninguna fila quedará persistida. Después del commit establecerá la cookie. Esto evita mantener una transacción abierta durante Argon2id.
 
