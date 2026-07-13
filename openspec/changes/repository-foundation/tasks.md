@@ -106,20 +106,20 @@
 
 ## 10. GitHub Actions
 
-- [ ] Crear un workflow de CI para `push` y `pull_request`.
-- [ ] Configurar Node.js 22.
-- [ ] Configurar la versión de pnpm declarada por el repositorio.
-- [ ] Instalar dependencias mediante el lockfile.
-- [ ] Ejecutar `pnpm format:check`.
-- [ ] Ejecutar `pnpm lint`.
-- [ ] Ejecutar `pnpm typecheck`.
-- [ ] Ejecutar `pnpm test`.
-- [ ] Ejecutar `pnpm test:integration`.
-- [ ] Ejecutar `pnpm build`.
-- [ ] Instalar únicamente Chromium para Playwright.
-- [ ] Ejecutar `pnpm test:e2e`.
-- [ ] No levantar PostgreSQL porque los tests del Milestone 0 no dependen de la base de datos.
-- [ ] No agregar deploy ni publicación de artefactos.
+- [x] Crear un workflow de CI para `push` y `pull_request`.
+- [x] Configurar Node.js 22.
+- [x] Configurar la versión de pnpm declarada por el repositorio.
+- [x] Instalar dependencias mediante el lockfile.
+- [x] Ejecutar `pnpm format:check`.
+- [x] Ejecutar `pnpm lint`.
+- [x] Ejecutar `pnpm typecheck`.
+- [x] Ejecutar `pnpm test`.
+- [x] Ejecutar `pnpm test:integration`.
+- [x] Ejecutar `pnpm build`.
+- [x] Instalar únicamente Chromium para Playwright.
+- [x] Ejecutar `pnpm test:e2e`.
+- [x] No levantar PostgreSQL porque los tests del Milestone 0 no dependen de la base de datos.
+- [x] No agregar deploy ni publicación de artefactos.
 
 ## 11. README
 
