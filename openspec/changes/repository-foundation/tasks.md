@@ -140,21 +140,21 @@
 
 ## 12. Validación final
 
-- [ ] Ejecutar `pnpm install`.
-- [ ] Verificar que `pnpm-lock.yaml` no tenga cambios inesperados después de una segunda instalación.
-- [ ] Ejecutar `pnpm format:check`.
-- [ ] Ejecutar `pnpm lint`.
-- [ ] Ejecutar `pnpm typecheck`.
-- [ ] Ejecutar `pnpm test`.
-- [ ] Ejecutar `pnpm test:integration`.
-- [ ] Ejecutar `pnpm build`.
-- [ ] Ejecutar `pnpm test:e2e`.
-- [ ] Ejecutar `docker compose config`.
-- [ ] Levantar PostgreSQL y comprobar que alcanza el estado `healthy`.
-- [ ] Iniciar `pnpm dev`.
-- [ ] Verificar que la web responda en `http://localhost:3000`.
-- [ ] Verificar que la API responda en `http://localhost:3001/health`.
-- [ ] Verificar que el health check devuelva HTTP `200` y `{ "status": "ok" }`.
-- [ ] Ejecutar `openspec validate repository-foundation --strict`.
-- [ ] Revisar el diff completo.
-- [ ] Confirmar que no se agregó autenticación, dominio, Kanban, deploy ni otras funcionalidades de milestones posteriores.
+- [x] Ejecutar `pnpm install`.
+- [x] Verificar que `pnpm-lock.yaml` no tenga cambios inesperados después de una segunda instalación.
+- [x] Ejecutar `pnpm format:check`.
+- [x] Ejecutar `pnpm lint`.
+- [x] Ejecutar `pnpm typecheck`.
+- [x] Ejecutar `pnpm test`.
+- [x] Ejecutar `pnpm test:integration`.
+- [x] Ejecutar `pnpm build`.
+- [x] Ejecutar `pnpm test:e2e`.
+- [x] Ejecutar `docker compose config`.
+- [x] Levantar PostgreSQL y comprobar que alcanza el estado `healthy`.
+- [x] Iniciar `pnpm dev`.
+- [x] Verificar que la web responda en `http://localhost:3000`.
+- [x] Verificar que la API responda en `http://localhost:3001/health`.
+- [x] Verificar que el health check devuelva HTTP `200` y `{ "status": "ok" }`.
+- [x] Ejecutar `openspec validate repository-foundation --strict`.
+- [x] Revisar el diff completo.
+- [x] Confirmar que no se agregó autenticación, dominio, Kanban, deploy ni otras funcionalidades de milestones posteriores.
