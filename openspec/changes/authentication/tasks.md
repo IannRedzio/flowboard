@@ -12,13 +12,13 @@
 
 ## 2. Modelos Prisma y migración
 
-- [ ] 2.1 Definir el modelo `User` con UUID, `email` único, `passwordHash`, `createdAt` y `updatedAt`, sin campos de perfil o autorización.
-- [ ] 2.2 Definir el modelo `Session` con UUID, `tokenHash` único, `userId`, `createdAt` y `expiresAt`, sin `lastUsedAt`.
-- [ ] 2.3 Configurar la relación obligatoria `Session.userId` hacia `User.id` con eliminación en cascade.
-- [ ] 2.4 Agregar únicamente los índices requeridos para consultar sesiones por usuario y expiración.
-- [ ] 2.5 Generar la migración inicial de Authentication y revisar manualmente tablas, constraints, foreign key e índices.
-- [ ] 2.6 Regenerar Prisma Client y ejecutar `prisma:validate` sobre el schema actualizado.
-- [ ] 2.7 Verificar `prisma migrate deploy` sobre una base PostgreSQL vacía y confirmar que no quedan migraciones pendientes.
+- [x] 2.1 Definir el modelo `User` con UUID, `email` único, `passwordHash`, `createdAt` y `updatedAt`, sin campos de perfil o autorización.
+- [x] 2.2 Definir el modelo `Session` con UUID, `tokenHash` único, `userId`, `createdAt` y `expiresAt`, sin `lastUsedAt`.
+- [x] 2.3 Configurar la relación obligatoria `Session.userId` hacia `User.id` con eliminación en cascade.
+- [x] 2.4 Agregar únicamente los índices requeridos para consultar sesiones por usuario y expiración.
+- [x] 2.5 Generar la migración inicial de Authentication y revisar manualmente tablas, constraints, foreign key e índices.
+- [x] 2.6 Regenerar Prisma Client y ejecutar `prisma:validate` sobre el schema actualizado.
+- [x] 2.7 Verificar `prisma migrate deploy` sobre una base PostgreSQL vacía y confirmar que no quedan migraciones pendientes.
 
 ## 3. Persistencia y transacciones
 
