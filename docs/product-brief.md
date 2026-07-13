@@ -14,12 +14,12 @@ FlowBoard no busca replicar toda la complejidad de Jira. Busca ofrecer una exper
 
 Los equipos pequeños suelen necesitar una herramienta para:
 
-* organizar proyectos;
-* registrar tareas;
-* asignar responsables;
-* visualizar el estado del trabajo;
-* identificar tareas bloqueadas o atrasadas;
-* mantener un historial básico de actividad.
+- organizar proyectos;
+- registrar tareas;
+- asignar responsables;
+- visualizar el estado del trabajo;
+- identificar tareas bloqueadas o atrasadas;
+- mantener un historial básico de actividad.
 
 Muchas herramientas existentes ofrecen demasiadas configuraciones, pantallas y funcionalidades para proyectos pequeños.
 
@@ -49,12 +49,12 @@ FlowBoard permite crear un workspace, organizar proyectos y gestionar issues des
 
 La aplicación prioriza:
 
-* simplicidad;
-* velocidad;
-* claridad visual;
-* colaboración;
-* trazabilidad de cambios;
-* buena experiencia de desarrollo y mantenimiento.
+- simplicidad;
+- velocidad;
+- claridad visual;
+- colaboración;
+- trazabilidad de cambios;
+- buena experiencia de desarrollo y mantenimiento.
 
 ---
 
@@ -78,10 +78,10 @@ Unidad de trabajo perteneciente a un proyecto.
 
 Una issue puede representar:
 
-* una tarea;
-* un bug;
-* una mejora;
-* una investigación.
+- una tarea;
+- un bug;
+- una mejora;
+- una investigación.
 
 ### Status
 
@@ -89,11 +89,11 @@ Estado configurable dentro del workflow de un proyecto.
 
 Ejemplos:
 
-* Backlog
-* Todo
-* In Progress
-* In Review
-* Done
+- Backlog
+- Todo
+- In Progress
+- In Review
+- Done
 
 ### Board
 
@@ -149,15 +149,15 @@ Cada feature debe poder justificarse por una necesidad concreta del usuario.
 
 El MVP debe permitir que un usuario pueda:
 
-* autenticarse;
-* crear un workspace;
-* crear un proyecto;
-* crear, editar y archivar issues;
-* asignar estados, prioridades y responsables;
-* visualizar issues en un board Kanban;
-* mover issues entre estados;
-* filtrar y buscar issues;
-* visualizar actividad básica.
+- autenticarse;
+- crear un workspace;
+- crear un proyecto;
+- crear, editar y archivar issues;
+- asignar estados, prioridades y responsables;
+- visualizar issues en un board Kanban;
+- mover issues entre estados;
+- filtrar y buscar issues;
+- visualizar actividad básica.
 
 ---
 
@@ -165,18 +165,18 @@ El MVP debe permitir que un usuario pueda:
 
 El MVP no incluirá:
 
-* aplicación móvil;
-* chat en tiempo real;
-* videollamadas;
-* diagramas de Gantt;
-* gestión avanzada de sprints;
-* automatizaciones configurables;
-* integraciones con GitHub o GitLab;
-* notificaciones push;
-* archivos adjuntos;
-* dependencias entre issues;
-* facturación;
-* permisos personalizados extremadamente detallados.
+- aplicación móvil;
+- chat en tiempo real;
+- videollamadas;
+- diagramas de Gantt;
+- gestión avanzada de sprints;
+- automatizaciones configurables;
+- integraciones con GitHub o GitLab;
+- notificaciones push;
+- archivos adjuntos;
+- dependencias entre issues;
+- facturación;
+- permisos personalizados extremadamente detallados.
 
 Estas funcionalidades podrán evaluarse después de completar y validar el MVP.
 
@@ -206,14 +206,14 @@ El proyecto también funcionará como experimento de desarrollo asistido por IA.
 
 Se medirán:
 
-* tiempo de planificación;
-* tiempo de implementación;
-* cantidad de prompts;
-* cantidad de correcciones manuales;
-* errores detectados;
-* tests generados;
-* cumplimiento de las especificaciones;
-* calidad final del código;
-* tiempo total hasta obtener una versión desplegable.
+- tiempo de planificación;
+- tiempo de implementación;
+- cantidad de prompts;
+- cantidad de correcciones manuales;
+- errores detectados;
+- tests generados;
+- cumplimiento de las especificaciones;
+- calidad final del código;
+- tiempo total hasta obtener una versión desplegable.
 
 El objetivo no es solamente desarrollar rápido, sino reducir el tiempo manteniendo calidad, seguridad y mantenibilidad.

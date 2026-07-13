@@ -68,4 +68,3 @@ rules:
     - Incluir lint, typecheck, tests y build como tareas de validación.
     - No marcar una tarea como terminada antes de ejecutar sus validaciones.
     - Si vas a ejecutar una terminal o instalar alguna librería antes usa el comando nvm use 22.
-    
