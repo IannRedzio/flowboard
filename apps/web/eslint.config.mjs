@@ -2,6 +2,7 @@ import eslintConfigPrettier from 'eslint-config-prettier';
 import { defineConfig, globalIgnores } from 'eslint/config';
 import nextVitals from 'eslint-config-next/core-web-vitals';
 import nextTs from 'eslint-config-next/typescript';
+import globals from 'globals';
 
 export default defineConfig([
   ...nextVitals,
@@ -17,5 +18,11 @@ export default defineConfig([
     'test-results/**',
     'next-env.d.ts',
   ]),
+  {
+    files: ['tests/**/*.ts'],
+    languageOptions: {
+      globals: globals.playwright,
+    },
+  },
   eslintConfigPrettier,
 ]);

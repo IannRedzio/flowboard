@@ -97,12 +97,12 @@
 
 ## 9. End-to-end tests del frontend
 
-- [ ] Configurar Playwright en `apps/web`.
-- [ ] Configurar únicamente Chromium para este milestone.
-- [ ] Agregar un test end-to-end que verifique la carga de la página inicial.
-- [ ] Hacer que Playwright inicie o reutilice el servidor web de prueba.
-- [ ] Exponer la ejecución mediante `pnpm test:e2e`.
-- [ ] Evitar que `pnpm test` ejecute Playwright.
+- [x] Configurar Playwright en `apps/web`.
+- [x] Configurar únicamente Chromium para este milestone.
+- [x] Agregar un test end-to-end que verifique la carga de la página inicial.
+- [x] Hacer que Playwright inicie o reutilice el servidor web de prueba.
+- [x] Exponer la ejecución mediante `pnpm test:e2e`.
+- [x] Evitar que `pnpm test` ejecute Playwright.
 
 ## 10. GitHub Actions
 
