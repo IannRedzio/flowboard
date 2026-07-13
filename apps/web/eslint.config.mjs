@@ -24,5 +24,11 @@ export default defineConfig([
       globals: globals.playwright,
     },
   },
+  {
+    files: ['config/**/*.test.mjs'],
+    languageOptions: {
+      globals: globals.node,
+    },
+  },
   eslintConfigPrettier,
 ]);

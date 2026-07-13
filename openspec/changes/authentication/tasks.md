@@ -1,14 +1,14 @@
 ## 1. Dependencias y configuración
 
-- [ ] 1.1 Evaluar la librería Argon2 para Node.js y revisar explícitamente sus scripts `preinstall`, `install` y `postinstall`, binarios precompilados, fallback nativo y dependencias transitivas antes de aprobarla.
-- [ ] 1.2 Verificar que la librería Argon2 seleccionada instala y funciona con Node.js 22, pnpm 10 y el runner Ubuntu de GitHub Actions sin aprobar scripts de lifecycle de forma indiscriminada.
-- [ ] 1.3 Agregar en `apps/api`, después de esa verificación, únicamente las dependencias aprobadas para Argon2id, parsing de cookies y rate limiting de NestJS.
-- [ ] 1.4 Agregar en `apps/web` React Hook Form, Zod y su resolver para los formularios de autenticación, sin incorporar TanStack Query.
-- [ ] 1.5 Actualizar el lockfile con Node.js 22 y revisar que no se introduzcan dependencias ajenas a Authentication.
-- [ ] 1.6 Extender el runtime y `apps/api/.env.example` únicamente con `WEB_ORIGIN`, incluyendo valores seguros para `development`, `test` y `production`.
-- [ ] 1.7 Crear `apps/web/.env.example` con `API_INTERNAL_URL` y documentar que pertenece exclusivamente al runtime server-side de la web.
-- [ ] 1.8 Validar `API_INTERNAL_URL` desde la configuración o helpers server-only de `apps/web` sin incorporarla al schema ni al runtime de NestJS.
-- [ ] 1.9 Agregar tests de configuración para ownership, variables ausentes, URLs inválidas y diferencias de atributos de cookie por entorno.
+- [x] 1.1 Evaluar la librería Argon2 para Node.js y revisar explícitamente sus scripts `preinstall`, `install` y `postinstall`, binarios precompilados, fallback nativo y dependencias transitivas antes de aprobarla.
+- [x] 1.2 Verificar que la librería Argon2 seleccionada instala y funciona con Node.js 22, pnpm 10 y el runner Ubuntu de GitHub Actions sin aprobar scripts de lifecycle de forma indiscriminada.
+- [x] 1.3 Agregar en `apps/api`, después de esa verificación, únicamente las dependencias aprobadas para Argon2id, parsing de cookies y rate limiting de NestJS.
+- [x] 1.4 Agregar en `apps/web` React Hook Form, Zod y su resolver para los formularios de autenticación, sin incorporar TanStack Query.
+- [x] 1.5 Actualizar el lockfile con Node.js 22 y revisar que no se introduzcan dependencias ajenas a Authentication.
+- [x] 1.6 Extender el runtime y `apps/api/.env.example` únicamente con `WEB_ORIGIN`, incluyendo valores seguros para `development`, `test` y `production`.
+- [x] 1.7 Crear `apps/web/.env.example` con `API_INTERNAL_URL` y documentar que pertenece exclusivamente al runtime server-side de la web.
+- [x] 1.8 Validar `API_INTERNAL_URL` desde la configuración o helpers server-only de `apps/web` sin incorporarla al schema ni al runtime de NestJS.
+- [x] 1.9 Agregar tests de configuración para ownership, variables ausentes, URLs inválidas y diferencias de atributos de cookie por entorno.
 
 ## 2. Modelos Prisma y migración
 
