@@ -86,14 +86,14 @@
 
 ## 8. Tests del backend
 
-- [ ] Configurar Jest como runner de unit tests para la API.
-- [ ] Agregar un unit test mínimo que valide la configuración del runner sin inventar reglas de negocio.
-- [ ] Configurar Jest y Supertest para integration tests.
-- [ ] Agregar un integration test para `GET /health`.
-- [ ] Verificar que el integration test compruebe HTTP `200`.
-- [ ] Verificar que el integration test compruebe exactamente `{ "status": "ok" }`.
-- [ ] Mantener los integration tests independientes de PostgreSQL en este milestone.
-- [ ] Separar la ejecución de unit tests e integration tests mediante scripts específicos.
+- [x] Configurar Jest como runner de unit tests para la API.
+- [x] Agregar un unit test mínimo que valide la configuración del runner sin inventar reglas de negocio.
+- [x] Configurar Jest y Supertest para integration tests.
+- [x] Agregar un integration test para `GET /health`.
+- [x] Verificar que el integration test compruebe HTTP `200`.
+- [x] Verificar que el integration test compruebe exactamente `{ "status": "ok" }`.
+- [x] Mantener los integration tests independientes de PostgreSQL en este milestone.
+- [x] Separar la ejecución de unit tests e integration tests mediante scripts específicos.
 
 ## 9. End-to-end tests del frontend
 
