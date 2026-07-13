@@ -123,20 +123,20 @@
 
 ## 11. README
 
-- [ ] Documentar Node.js 22 y la versión requerida de pnpm.
-- [ ] Documentar la instalación mediante `pnpm install`.
-- [ ] Documentar los archivos de variables de entorno de ejemplo.
-- [ ] Documentar cómo levantar y detener PostgreSQL.
-- [ ] Documentar los puertos `3000`, `3001` y `5432`.
-- [ ] Documentar cómo ejecutar `pnpm dev`.
-- [ ] Documentar `pnpm format` y `pnpm format:check`.
-- [ ] Documentar `pnpm lint` y `pnpm typecheck`.
-- [ ] Documentar `pnpm test` y `pnpm test:integration`.
-- [ ] Documentar `pnpm test:e2e`.
-- [ ] Documentar `pnpm build`.
-- [ ] Documentar el endpoint `GET /health` y su respuesta.
-- [ ] Documentar la estructura actual del monorepo.
-- [ ] Aclarar que autenticación, dominio, Kanban y deploy quedan fuera del Milestone 0.
+- [x] Documentar Node.js 22 y la versión requerida de pnpm.
+- [x] Documentar la instalación mediante `pnpm install`.
+- [x] Documentar los archivos de variables de entorno de ejemplo.
+- [x] Documentar cómo levantar y detener PostgreSQL.
+- [x] Documentar los puertos `3000`, `3001` y `5432`.
+- [x] Documentar cómo ejecutar `pnpm dev`.
+- [x] Documentar `pnpm format` y `pnpm format:check`.
+- [x] Documentar `pnpm lint` y `pnpm typecheck`.
+- [x] Documentar `pnpm test` y `pnpm test:integration`.
+- [x] Documentar `pnpm test:e2e`.
+- [x] Documentar `pnpm build`.
+- [x] Documentar el endpoint `GET /health` y su respuesta.
+- [x] Documentar la estructura actual del monorepo.
+- [x] Aclarar que autenticación, dominio, Kanban y deploy quedan fuera del Milestone 0.
 
 ## 12. Validación final
 
