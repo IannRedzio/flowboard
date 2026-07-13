@@ -22,13 +22,13 @@
 
 ## 3. Persistencia y transacciones
 
-- [ ] 3.1 Incorporar un `PrismaService` con lifecycle explícito y registrarlo sin exponer Prisma desde controllers.
-- [ ] 3.2 Definir un repositorio cohesivo para crear y buscar usuarios por email normalizado.
-- [ ] 3.3 Implementar creación y consulta de sesiones mediante `tokenHash`, incluyendo la relación con el usuario.
-- [ ] 3.4 Implementar revocación idempotente de una sesión mediante eliminación por `tokenHash`.
-- [ ] 3.5 Implementar la consulta de sesiones vigentes usando `expiresAt` sin renovar su expiración.
-- [ ] 3.6 Implementar la transacción que crea `User` y su primera `Session` de forma atómica.
-- [ ] 3.7 Traducir la carrera por unicidad de email a `EMAIL_ALREADY_REGISTERED` sin filtrar errores de Prisma.
+- [x] 3.1 Incorporar un `PrismaService` con lifecycle explícito y registrarlo sin exponer Prisma desde controllers.
+- [x] 3.2 Definir un repositorio cohesivo para crear y buscar usuarios por email normalizado.
+- [x] 3.3 Implementar creación y consulta de sesiones mediante `tokenHash`, incluyendo la relación con el usuario.
+- [x] 3.4 Implementar revocación idempotente de una sesión mediante eliminación por `tokenHash`.
+- [x] 3.5 Implementar la consulta de sesiones vigentes usando `expiresAt` sin renovar su expiración.
+- [x] 3.6 Implementar la transacción que crea `User` y su primera `Session` de forma atómica.
+- [x] 3.7 Traducir la carrera por unicidad de email a `EMAIL_ALREADY_REGISTERED` sin filtrar errores de Prisma.
 
 ## 4. Hashing y tokens
 
